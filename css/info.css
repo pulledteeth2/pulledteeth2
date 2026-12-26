@@ -127,10 +127,27 @@ input:checked ~ label {
     z-index: 5;
     flex-wrap: wrap;
     justify-content: center;
+    width: 100%;
 }
 
 .navatrols-entries {
+    position: absolute;
+    display: flex;
+    /* left: -1%; */
     z-index: 5;
+    flex-wrap: wrap;
+    justify-content: center;
+    width: 100%;
+}
+
+.hensodyne-entries {
+    position: absolute;
+    display: flex;
+    /* left: -1%; */
+    z-index: 5;
+    flex-wrap: wrap;
+    justify-content: center;
+    width: 100%;
 }
 /* .entries .navatrols {
     background-color: var(--navatrols_gray);
@@ -206,7 +223,7 @@ input#hensodyne:checked ~ .entries .hensodyne {
 /* ----------------------------------------------------------------- */
 /* resizing */
 
-@media (max-width: 575.98px) {
+/* @media (max-width: 575.98px) {
     .entries {
         justify-content: center;
     }
@@ -225,5 +242,20 @@ input#hensodyne:checked ~ .entries .hensodyne {
 @media (min-width: 768px) {
     .entries {
         justify-content: space-around;
+    }
+
+    @media (min-width: 360px) {
+        .select {
+            width: 75%;
+            justify-self: center;
+        }
+    }
+
+} */
+
+@media (max-width: 800px) {
+    .select {
+        width: 60%;
+        left: 150px;
     }
 }

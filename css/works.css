@@ -126,6 +126,21 @@ body {
     text-align: center;
 }
 
+/* be a man */
+.work button {
+    border: black 2px solid;
+    background-color: white;
+    cursor: pointer;
+    transition-property: background-color, color;
+    transition-duration: 0.5s;
+    transition-timing-function: ease-in-out;
+}
+
+.work button:hover {
+    background-color: #000;
+    color: #fff;
+}
+
 /* fiog specific */
 .work .zay-text {
     display: flex;
